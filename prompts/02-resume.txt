@@ -1,0 +1,1 @@
+Resume the LevelUp build. Read AGENTS.md and plan.md, find the first unchecked step, check `git status` for half-finished work, finish that single step, verify it, tick it in plan.md, log one line, commit, and stop. Reply in max 5 lines with what was done, how to run/test it, and the next step id.

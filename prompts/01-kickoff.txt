@@ -1,0 +1,17 @@
+You are building "LevelUp", a personal self-improvement app, in small resumable steps because my AI credits are limited.
+
+First read these files in the workspace root: AGENTS.md, plan.md, design.md.
+If any are missing, tell me and stop.
+
+Key facts (details are in the files):
+- The AI provider is Google AI Studio (Gemini API, free tier) through the official google-genai SDK. No other AI provider.
+- I enter the Telegram bot token and the Google AI Studio key INSIDE the app (a /setup web page first, later a Connections screen in the Flet app). They are stored encrypted and shown masked. Never hardcode or commit keys, and never ask me to paste a key into this chat.
+
+Then follow the Resume protocol in AGENTS.md exactly:
+- Find the first unchecked step in plan.md (right now it should be step 0.1).
+- Do ONLY that step.
+- Verify its "Done when" check.
+- Tick the box, add one line to the Progress Log, commit with git.
+- Stop and reply in max 5 lines: what you did, how to run/test it, the next step id.
+
+Do not start the next step. Do not refactor or add features that are not in the step. Do not read files you do not need. Make sure .gitignore exists before anything else.
